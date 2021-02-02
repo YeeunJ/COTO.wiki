@@ -7,7 +7,7 @@
 ### 1. 서비스
 * 서비스 상세
 * 사용 가이드
-* [기술 상세](https://github.com/YeeunJ/COTO/wiki/기술_상세)
+* [기술 상세](https://github.com/YeeunJ/COTO/wiki/기술-상세)
 
 ### 2. 디자인
 * UI/UX
