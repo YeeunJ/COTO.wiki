@@ -14,7 +14,7 @@
 * 리소스
 
 ### 3. 협업
-* [개발일지](https://github.com/YeeunJ/codingTogether/wiki/개발일지)
+* [개발일지](https://github.com/YeeunJ/COTO/wiki/개발일지)
 * 협업 컨벤션
 * 프로젝트 참여자
 
