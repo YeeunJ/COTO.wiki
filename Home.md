@@ -10,8 +10,8 @@
 * [기술 상세](https://github.com/YeeunJ/COTO/wiki/기술-상세)
 
 ### 2. 디자인
-* BI (https://github.com/YeeunJ/COTO/wiki/BI)
-* UI/UX (https://github.com/YeeunJ/COTO/wiki/UI-UX)
+* [BI](https://github.com/YeeunJ/COTO/wiki/BI)
+* [UI/UX](https://github.com/YeeunJ/COTO/wiki/UI-UX)
 * 리소스
 
 ### 3. 협업
