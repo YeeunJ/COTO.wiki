@@ -16,7 +16,7 @@
 
 ### 3. 협업
 * [개발일지](https://github.com/YeeunJ/COTO/wiki/개발일지)
-* 협업 컨벤션
+* [협업 컨벤션](https://github.com/YeeunJ/COTO/wiki/협업컨벤션)
 * 프로젝트 참여자
 
 ### 4. 회고
