@@ -5,7 +5,7 @@
 ### 0. [Home](https://github.com/YeeunJ/codingTogether/wiki)
 
 ### 1. 서비스
-* [서비스 상세](https://github.com/YeeunJ/COTO/wiki/서비스 상세)
+* [서비스 상세](https://github.com/YeeunJ/COTO/wiki/서비스-상세)
 * 사용 가이드
 * [기술 상세](https://github.com/YeeunJ/COTO/wiki/기술-상세)
 
